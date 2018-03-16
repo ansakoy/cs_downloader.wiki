@@ -1,4 +1,5 @@
 CSDownloader - это инструмент для выгрузки данных через API портала "Госзатраты" (https://clearspending.ru).
+Язык программирования: Python 3
 Доступно два интерфейса:
 * [интерфейс командной строки](https://github.com/ansakoy/cs_downloader/wiki/Интерфейс-командной-строки);
 * [телеграм-бот](https://github.com/ansakoy/cs_downloader/wiki/Интерфейс-телеграм-бота) (@csdownloaderbot).
